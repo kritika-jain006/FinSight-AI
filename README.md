@@ -170,13 +170,7 @@ npm run dev
 - Bank account integration
 - Voice-enabled finance assistant
 
----
 
-## Screenshots
-
-_Add screenshots of the dashboard, login page, and analytics here._
-
----
 
 ## Contributing
 
@@ -200,4 +194,3 @@ This project is licensed under the MIT License.
 
 **Kritika Jain**
 
-GitHub: https://github.com/kritika-jain006
